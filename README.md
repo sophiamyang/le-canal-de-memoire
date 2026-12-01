@@ -15,6 +15,10 @@ Play it here: https://sophiamyang.github.io/le-canal-de-memoire/
 
 The whole game is a single HTML file that runs in the browser.
 
+## Make one for your own street
+
+The process behind this game is written up as an agent skill: [`skills/recreate-city-view`](skills/recreate-city-view/SKILL.md). Give it to an AI coding agent along with an address or a route. It covers map data, checking each shop's door and interior against dated photos, matching the look, keeping it fast, testing, and shipping.
+
 ## Credits
 
 - Canal geometry: © OpenStreetMap contributors
